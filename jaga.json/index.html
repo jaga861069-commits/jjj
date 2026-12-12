@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hearth &amp; Harvest — Artisan Food &amp; Fresh Meal Delivery</title>
+  <meta name="description"
+    content="Order chef-crafted artisan pizzas, harvest bowls, handmade pasta, wagyu burgers, and decadent desserts delivered fresh in 30 minutes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+
+<body>
+  <!-- Top Promo Banner -->
+  <div class="promo-bar" role="region" aria-label="Promotions">
+    <div class="container promo-bar__inner">
+      <span>🌿 Free express delivery on orders over <strong>$45</strong></span>
+      <span class="promo-bar__divider">•</span>
+      <button type="button" class="promo-copy-btn" data-promo="FRESH15" title="Click to copy promo code">
+        Use code <strong>FRESH15</strong> for 15% off your first order
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Hearth & Harvest Home">
+        <span class="brand__mark" aria-hidden="true">🔥</span>
+        <span class="brand__text">
+          <span class="brand__name">Jaga ;</span>
+          <span class="brand__tag"></span>
+        </span>
+      </a>
+
+      <button type="button" class="delivery-pill" id="delivery-pill" aria-label="Change delivery address and time">
+        <span class="delivery-pill__icon" aria-hidden="true">📍</span>
+        <span class="delivery-pill__text">
+          <strong id="header-address-label">Downtown · 25–35 min</strong>
+          <small id="header-slot-label">Express Delivery</small>
+        </span>
+        <span class="delivery-pill__chevron" aria-hidden="true">▾</span>
+      </button>
+
+      <div class="search-wrap" role="search">
+        <span class="search-wrap__icon" aria-hidden="true">🔍</span>
+        <input type="search" id="search-input" class="search-input"
+          placeholder="Search dishes, ingredients, or dietary..." aria-label="Search menu" />
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="favorites-toggle-btn" aria-label="Show saved favorites"
+          aria-pressed="false" title="Favorites">
+          <span aria-hidden="true">♡</span>
+          <span class="badge" id="favorites-count" hidden>0</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="orders-btn" aria-label="View orders and tracking" title="My Orders">
+          <span aria-hidden="true">🧾</span>
+          <span class="badge badge--accent" id="orders-count" hidden>0</span>
+        </button>
+
+        <button type="button" class="cart-btn" id="cart-open-btn" aria-label="Open shopping cart">
+          <span class="cart-btn__icon" aria-hidden="true">🛍️</span>
+          <span class="cart-btn__label">Cart</span>
+          <span class="cart-btn__count" id="cart-count">0</span>
+          <span class="cart-btn__total" id="cart-header-total">$0.00</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Kitchens open now · Fresh seasonal menu
+          </div>
+          <h1 class="hero__title">
+            Chef-crafted meals, <em>delivered warm</em> to your table.
+          </h1>
+          <p class="hero__subtitle">
+            From 72-hour fermented wood-fired sourdough pizzas to seared wild salmon bowls and hand-rolled truffle
+            pasta—prepared to order with local farm produce.
+          </p>
+          <div class="hero__cta">
+            <a href="#menu" class="btn btn--primary btn--lg">Explore Today's Menu</a>
+            <button type="button" class="btn btn--outline btn--lg" id="add-feast-bundle-btn">
+              Order Chef's Duo · $36 <span class="save-pill">Save $8</span>
+            </button>
+          </div>
+          <div class="hero__stats" aria-label="Storefront highlights">
+            <div class="stat">
+              <strong>4.9 ★</strong>
+              <span>2,400+ local reviews</span>
+            </div>
+            <div class="stat">
+              <strong>28 min</strong>
+              <span>Avg. doorstep delivery</span>
+            </div>
+            <div class="stat">
+              <strong>100%</strong>
+              <span>Recyclable eco-packaging</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__image-card">
+            <img src="assets/images/hero-feast.jpg"
+              alt="Artisan wood-fired pizza, roasted salmon harvest bowl, and fresh sourdough spread on a dining table"
+              class="hero__img" />
+            <div class="hero__floating-card">
+              <span class="floating-badge">🔥 Most Ordered Today</span>
+              <strong>Burrata &amp; Charred Tomato Pizza</strong>
+              <span class="floating-meta">Ready in 18–22 min · $18.50</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Bundles Strip -->
+    <section class="bundles-section" aria-label="Curated Meal Bundles">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Value Meal Boxes</span>
+            <h2 class="section-title">Curated Feasts &amp; Combos</h2>
+          </div>
+          <p class="section-sub">Paired by our executive chef with built-in bundle savings.</p>
+        </div>
+        <div class="bundles-grid" id="bundles-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Catalog -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <span class="section-kicker">Freshly Prepared</span>
+            <h2 class="section-title">Today's Artisan Menu</h2>
+          </div>
+          <div class="sort-wrap">
+            <label for="sort-select" class="sr-only">Sort dishes</label>
+            <select id="sort-select" class="sort-select">
+              <option value="featured">Sort: Chef's Picks</option>
+              <option value="rating">Sort: Highest Rated</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="prep-asc">Fastest Prep Time</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="category-bar" id="category-bar" role="tablist" aria-label="Food categories"></div>
+
+        <!-- Dietary Filter Chips & Active Filter Info -->
+        <div class="filter-bar">
+          <div class="dietary-chips" id="dietary-chips" role="group" aria-label="Dietary filters"></div>
+          <div class="results-meta">
+            <span id="results-count">Showing all dishes</span>
+            <button type="button" class="link-btn" id="reset-filters-btn" hidden>Clear filters</button>
+          </div>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state__icon">🍽️</div>
+          <h3>No dishes match those filters</h3>
+          <p>Try clearing your search or dietary filters to explore the full kitchen menu.</p>
+          <button type="button" class="btn btn--primary" id="empty-reset-btn">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works / Craft Promise -->
+    <section class="craft-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-kicker">Farm to Doorstep</span>
+          <h2 class="section-title">Why Diners Love Hearth &amp; Harvest</h2>
+        </div>
+        <div class="craft-grid">
+          <article class="craft-card">
+            <span class="craft-card__icon" aria-hidden="true">🌾</span>
+            <h3>Morning Farm Harvest</h3>
+            <p>Organic greens, pasture-raised proteins, and heirloom grains arrive at our kitchen before dawn every
+              single day.</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-card__icon" aria-hidden="true">👨‍🍳</span>
+            <h3>Cooked to Order</h3>
+            <p>Nothing sits under heat lamps. Your pizza hits the 850°F stone oven and your pasta hits the pan only when
+              you order.</p>
+          </article>
+          <article class="craft-card">
+            <span class="craft-card__icon" aria-hidden="true">🛵</span>
+            <h3>Insulated Express Delivery</h3>
+            <p>Dedicated couriers carry thermal &amp; chilled compartments so crispy crusts stay crisp and cold bowls
+              stay vibrant.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand__mark" aria-hidden="true">🔥</span>
+          <span class="brand__text">
+            <span class="brand__name">Hearth &amp; Harvest</span>
+            <span class="brand__tag">Artisan Kitchen</span>
+          </span>
+        </div>
+        <p>Seasonal gourmet meals, wood-fired classics, and pantry treats delivered daily from 10:30 AM to 11:00 PM.</p>
+      </div>
+      <div>
+        <h4>Kitchen Hours</h4>
+        <ul class="footer-list">
+          <li>Mon–Thu: 10:30 AM – 10:30 PM</li>
+          <li>Fri–Sun: 10:00 AM – 11:30 PM</li>
+          <li>412 Mercer St, Culinary District</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Promo Codes</h4>
+        <ul class="footer-list">
+          <li><button type="button" class="link-btn promo-copy-btn" data-promo="FRESH15"><strong>FRESH15</strong> — 15%
+              off order</button></li>
+          <li><button type="button" class="link-btn promo-copy-btn" data-promo="FREEDEL"><strong>FREEDEL</strong> — Free
+              delivery</button></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Join the Table</h4>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+          <button type="submit" class="btn btn--primary">Join</button>
+        </form>
+        <p class="footer-note">Weekly seasonal drops &amp; secret menu invites.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Hearth &amp; Harvest Kitchen Co.</span>
+      <span>100% Compostable Packaging · Allergen-Safe Prep</span>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Cart Drawer -->
+  <div class="backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title"
+    hidden>
+    <div class="cart-drawer__header">
+      <h2 id="cart-drawer-title">Your Order</h2>
+      <button type="button" class="close-btn" id="cart-close-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="free-delivery-banner" id="free-delivery-banner">
+      <p id="free-delivery-text">Add <strong>$45.00</strong> more for free express delivery</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="free-delivery-progress" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-drawer__body" id="cart-items-container"></div>
+
+    <div class="cart-drawer__footer" id="cart-footer" hidden>
+      <!-- Promo Code -->
+      <form class="promo-form" id="promo-form">
+        <input type="text" id="promo-input" placeholder="Promo code (e.g. FRESH15)" aria-label="Promo code" />
+        <button type="submit" class="btn btn--outline btn--sm">Apply</button>
+      </form>
+      <div class="applied-promo" id="applied-promo" hidden>
+        <span id="applied-promo-label"></span>
+        <button type="button" class="link-btn" id="remove-promo-btn">Remove</button>
+      </div>
+
+      <!-- Courier Tip -->
+      <div class="tip-row">
+        <span>Courier Tip</span>
+        <div class="tip-pills" id="tip-pills" role="group" aria-label="Courier tip percentage">
+          <button type="button" class="tip-pill" data-tip="0">0%</button>
+          <button type="button" class="tip-pill is-active" data-tip="10">10%</button>
+          <button type="button" class="tip-pill" data-tip="15">15%</button>
+          <button type="button" class="tip-pill" data-tip="20">20%</button>
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <dl class="summary-list">
+        <div class="summary-row">
+          <dt>Subtotal</dt>
+          <dd id="summary-subtotal">$0.00</dd>
+        </div>
+        <div class="summary-row summary-row--discount" id="summary-discount-row" hidden>
+          <dt>Discount</dt>
+          <dd id="summary-discount">-$0.00</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Delivery Fee</dt>
+          <dd id="summary-delivery">$4.99</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Courier Tip</dt>
+          <dd id="summary-tip">$0.00</dd>
+        </div>
+        <div class="summary-row">
+          <dt>Estimated Tax (8%)</dt>
+          <dd id="summary-tax">$0.00</dd>
+        </div>
+        <div class="summary-row summary-row--total">
+          <dt>Total</dt>
+          <dd id="summary-total">$0.00</dd>
+        </div>
+      </dl>
+
+      <button type="button" class="btn btn--primary btn--block btn--lg" id="checkout-btn">
+        Proceed to Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Dish Quick-View & Customization Modal -->
+  <div class="modal-overlay" id="dish-modal-overlay" hidden>
+    <div class="modal modal--dish" role="dialog" aria-modal="true" aria-labelledby="dish-modal-title">
+      <button type="button" class="close-btn modal__close" id="dish-modal-close"
+        aria-label="Close dish details">✕</button>
+      <div class="dish-modal__grid" id="dish-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Delivery Location & Time Modal -->
+  <div class="modal-overlay" id="location-modal-overlay" hidden>
+    <div class="modal modal--sm" role="dialog" aria-modal="true" aria-labelledby="location-modal-title">
+      <div class="modal__header">
+        <h2 id="location-modal-title">Delivery Preferences</h2>
+        <button type="button" class="close-btn" id="location-modal-close" aria-label="Close">✕</button>
+      </div>
+      <form id="location-form" class="modal__form">
+        <div class="form-group">
+          <label for="location-area">Neighborhood / Street Address</label>
+          <input type="text" id="location-area" value="742 Mercer St, Downtown" required />
+        </div>
+        <div class="form-group">
+          <label for="location-slot">Delivery Window</label>
+          <select id="location-slot">
+            <option value="Express Delivery|25–35 min">Express Delivery (25–35 min)</option>
+            <option value="Lunch Slot|12:30 PM – 1:00 PM">Lunch Window (12:30 PM – 1:00 PM)</option>
+            <option value="Dinner Slot|6:30 PM – 7:00 PM">Dinner Window (6:30 PM – 7:00 PM)</option>
+            <option value="Kitchen Pickup|Ready in 15 min">Kitchen Pickup (Ready in 15 min)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block">Save Delivery Details</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="checkout-modal-overlay" hidden>
+    <div class="modal modal--md" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+      <div class="modal__header">
+        <h2 id="checkout-modal-title">Complete Your Order</h2>
+        <button type="button" class="close-btn" id="checkout-modal-close" aria-label="Close checkout">✕</button>
+      </div>
+      <form id="checkout-form" class="modal__form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="checkout-name">Full Name</label>
+            <input type="text" id="checkout-name" placeholder="Alex Rivera" required />
+          </div>
+          <div class="form-group">
+            <label for="checkout-phone">Phone Number</label>
+            <input type="tel" id="checkout-phone" placeholder="(555) 234-5678" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="checkout-address">Delivery Address &amp; Apt/Suite</label>
+          <input type="text" id="checkout-address" required />
+        </div>
+        <div class="form-group">
+          <label for="checkout-instructions">Drop-off Instructions (Optional)</label>
+          <input type="text" id="checkout-instructions" placeholder="Leave at front porch, ring bell once" />
+        </div>
+
+        <fieldset class="payment-methods">
+          <legend>Payment Method</legend>
+          <label class="radio-card">
+            <input type="radio" name="paymentMethod" value="Credit / Debit Card" checked />
+            <span>💳 Credit / Debit Card</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="paymentMethod" value="Express Wallet" />
+            <span>📱 Apple Pay / Digital Wallet</span>
+          </label>
+          <label class="radio-card">
+            <input type="radio" name="paymentMethod" value="Cash on Delivery" />
+            <span>💵 Pay on Delivery</span>
+          </label>
+        </fieldset>
+
+        <div class="checkout-summary-bar">
+          <span>Order Total (<span id="checkout-item-count">0</span> items)</span>
+          <strong id="checkout-total-amount">$0.00</strong>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--block btn--lg">
+          Place Order Now
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Orders & Live Tracker Modal -->
+  <div class="modal-overlay" id="orders-modal-overlay" hidden>
+    <div class="modal modal--md" role="dialog" aria-modal="true" aria-labelledby="orders-modal-title">
+      <div class="modal__header">
+        <h2 id="orders-modal-title">My Orders &amp; Live Tracking</h2>
+        <button type="button" class="close-btn" id="orders-modal-close" aria-label="Close orders">✕</button>
+      </div>
+      <div class="orders-modal__body" id="orders-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+
+</html>

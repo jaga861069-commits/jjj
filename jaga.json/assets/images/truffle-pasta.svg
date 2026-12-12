@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Black Truffle Wild Mushroom Tagliatelle">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#3a2f28" />
+      <stop offset="100%" stop-color="#1e1714" />
+    </radialGradient>
+    <radialGradient id="bowl" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#f7f2ea" />
+      <stop offset="80%" stop-color="#ded4c5" />
+      <stop offset="100%" stop-color="#b9ab97" />
+    </radialGradient>
+    <radialGradient id="cream" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3dfae" />
+      <stop offset="100%" stop-color="#d4b475" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <ellipse cx="410" cy="318" rx="220" ry="205" fill="#0f0b09" opacity="0.45" />
+  <circle cx="400" cy="300" r="210" fill="url(#bowl)" />
+  <circle cx="400" cy="300" r="165" fill="url(#cream)" />
+  <g fill="none" stroke="#e9c87a" stroke-width="14" stroke-linecap="round">
+    <path d="M275 280 C320 205, 470 200, 520 285" />
+    <path d="M270 315 C325 235, 475 245, 525 320" />
+    <path d="M285 345 C345 270, 460 275, 510 350" />
+    <path d="M305 245 C365 185, 455 190, 495 255" />
+    <path d="M305 375 C360 320, 450 320, 490 375" />
+    <path d="M335 295 C385 255, 430 265, 465 315" />
+  </g>
+  <g fill="none" stroke="#f7df9d" stroke-width="6" stroke-linecap="round" opacity="0.8">
+    <path d="M285 278 C335 212, 460 208, 510 282" />
+    <path d="M285 314 C340 245, 465 255, 512 318" />
+    <path d="M300 344 C355 278, 450 282, 498 346" />
+  </g>
+  <!-- Wild mushrooms -->
+  <g fill="#7a5438">
+    <ellipse cx="340" cy="255" rx="22" ry="13" transform="rotate(-18 340 255)" />
+    <ellipse cx="458" cy="272" rx="24" ry="14" transform="rotate(24 458 272)" />
+    <ellipse cx="395" cy="355" rx="20" ry="12" transform="rotate(8 395 355)" />
+  </g>
+  <!-- Black truffle shavings -->
+  <g fill="#221d1a">
+    <ellipse cx="392" cy="285" rx="16" ry="9" transform="rotate(-25 392 285)" />
+    <ellipse cx="425" cy="312" rx="14" ry="8" transform="rotate(35 425 312)" />
+    <ellipse cx="362" cy="318" rx="13" ry="7" transform="rotate(12 362 318)" />
+    <ellipse cx="412" cy="250" rx="12" ry="7" transform="rotate(-10 412 250)" />
+  </g>
+  <!-- Thyme sprigs -->
+  <g fill="#4f7b42">
+    <ellipse cx="378" cy="264" rx="8" ry="4" transform="rotate(-35 378 264)" />
+    <ellipse cx="440" cy="292" rx="8" ry="4" transform="rotate(25 440 292)" />
+    <ellipse cx="396" cy="332" rx="8" ry="4" transform="rotate(-15 396 332)" />
+  </g>
+</svg>

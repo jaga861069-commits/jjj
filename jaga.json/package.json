@@ -1,0 +1,9 @@
+{
+  "name": "hearth-and-harvest-food-ecommerce",
+  "version": "1.0.0",
+  "description": "Hearth & Harvest artisan food e-commerce storefront",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

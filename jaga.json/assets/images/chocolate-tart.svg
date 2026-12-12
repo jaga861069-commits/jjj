@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Salted Dark Chocolate Ganache Tart">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#f2ebe1" />
+      <stop offset="100%" stop-color="#ded2c2" />
+    </radialGradient>
+    <radialGradient id="ganache" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#4e2e24" />
+      <stop offset="70%" stop-color="#2b1712" />
+      <stop offset="100%" stop-color="#1b0d09" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <ellipse cx="410" cy="322" rx="225" ry="205" fill="#8b7a68" opacity="0.25" />
+  <circle cx="400" cy="300" r="210" fill="#fbf9f5" stroke="#e4dbd0" stroke-width="6" />
+  <!-- Tart crust -->
+  <circle cx="400" cy="300" r="145" fill="#6b442b" />
+  <circle cx="400" cy="300" r="130" fill="url(#ganache)" />
+  <!-- Glossy reflection -->
+  <path d="M315 245 C355 200, 445 200, 485 245" fill="none" stroke="#7d5345" stroke-width="8" stroke-linecap="round" opacity="0.38" />
+  <!-- Raspberries -->
+  <g>
+    <circle cx="385" cy="285" r="22" fill="#b82442" />
+    <circle cx="385" cy="285" r="7" fill="#680e20" />
+    <circle cx="425" cy="296" r="21" fill="#c92c4c" />
+    <circle cx="425" cy="296" r="6" fill="#680e20" />
+    <circle cx="398" cy="322" r="20" fill="#a81d39" />
+    <circle cx="398" cy="322" r="6" fill="#680e20" />
+  </g>
+  <!-- Mint leaf -->
+  <path d="M438 266 C462 246, 486 258, 476 282 C464 292, 446 284, 438 266 Z" fill="#3f7a47" />
+  <!-- Maldon sea salt flakes -->
+  <g fill="#ffffff" opacity="0.88">
+    <polygon points="348,270 355,266 358,273 351,276" />
+    <polygon points="445,334 452,331 454,338 447,340" />
+    <polygon points="365,342 371,338 374,344 367,347" />
+    <polygon points="420,256 426,253 428,259 421,261" />
+  </g>
+</svg>

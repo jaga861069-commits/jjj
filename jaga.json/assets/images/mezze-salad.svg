@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Grilled Halloumi and Mezze Quinoa Bowl">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#f7f1e7" />
+      <stop offset="100%" stop-color="#e5dac8" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <ellipse cx="410" cy="318" rx="220" ry="205" fill="#998a78" opacity="0.24" />
+  <circle cx="400" cy="300" r="205" fill="#ffffff" stroke="#e2d9cd" stroke-width="6" />
+  <circle cx="400" cy="300" r="172" fill="#f3ebd9" />
+  <!-- Greens -->
+  <g fill="#498146">
+    <ellipse cx="320" cy="255" rx="46" ry="30" transform="rotate(-25 320 255)" />
+    <ellipse cx="305" cy="315" rx="44" ry="28" transform="rotate(15 305 315)" />
+    <ellipse cx="350" cy="368" rx="46" ry="28" transform="rotate(-12 350 368)" />
+  </g>
+  <!-- Quinoa & chickpeas -->
+  <g fill="#d59a47">
+    <circle cx="445" cy="255" r="12" />
+    <circle cx="472" cy="272" r="12" />
+    <circle cx="452" cy="285" r="11" />
+    <circle cx="484" cy="296" r="12" />
+    <circle cx="465" cy="312" r="11" />
+    <circle cx="490" cy="322" r="12" />
+  </g>
+  <!-- Grilled Halloumi slices -->
+  <g>
+    <rect x="360" y="210" width="84" height="36" rx="10" fill="#f9e6b3" transform="rotate(-12 402 228)" />
+    <line x1="370" y1="224" x2="432" y2="212" stroke="#9e632d" stroke-width="5" stroke-linecap="round" />
+    <rect x="380" y="254" width="84" height="36" rx="10" fill="#f5de9f" transform="rotate(10 422 272)" />
+    <line x1="392" y1="266" x2="452" y2="278" stroke="#9e632d" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <!-- Cucumber & olives -->
+  <g>
+    <circle cx="430" cy="360" r="24" fill="#6aa84f" />
+    <circle cx="430" cy="360" r="16" fill="#d9ead3" />
+    <circle cx="468" cy="348" r="22" fill="#6aa84f" />
+    <circle cx="468" cy="348" r="14" fill="#d9ead3" />
+    <ellipse cx="362" cy="318" rx="11" ry="15" fill="#2c2432" />
+    <ellipse cx="404" cy="330" rx="11" ry="15" fill="#2c2432" />
+  </g>
+  <!-- Pomegranate seeds -->
+  <g fill="#b91d3a">
+    <circle cx="385" cy="298" r="6" />
+    <circle cx="418" cy="315" r="6" />
+    <circle cx="354" cy="278" r="5" />
+    <circle cx="445" cy="332" r="6" />
+    <circle cx="395" cy="365" r="5" />
+  </g>
+</svg>
